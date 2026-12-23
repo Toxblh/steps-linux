@@ -1,0 +1,6 @@
+[Plugin]
+Id=op6t-steps
+Name=Шаги
+Types=quick-setting;
+Comment=Шаги за сегодня, нажатие открывает приложение
+Plugin=/usr/lib64/phosh/plugins/libphosh-plugin-op6t-steps.so

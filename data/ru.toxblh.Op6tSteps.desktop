@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Шаги
+Comment=Сколько шагов пройдено по дням
+Exec=op6t-steps
+Icon=ru.toxblh.Op6tSteps-symbolic
+Categories=GTK;Utility;
+X-Purism-FormFactor=Workstation;Mobile;

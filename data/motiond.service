@@ -1,0 +1,21 @@
+[Unit]
+Description=Lift-to-wake and step counter (SLPI sensors)
+After=hexagonrpcd-sdsp.service
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/local/bin/motiond
+StateDirectory=motiond
+Restart=on-failure
+RestartSec=15
+Nice=10
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+RestrictAddressFamilies=AF_QIPCRTR
+DeviceAllow=/dev/uinput w
+DevicePolicy=closed
+
+[Install]
+WantedBy=multi-user.target
